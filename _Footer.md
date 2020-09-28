@@ -1,2 +1,2 @@
 ***
-NADHack - Newbury and District Hackspace, based in Thathcam, West Berkshire, UK.
+NADHack - Newbury and District Hackspace, based in Thatcham, West Berkshire, UK.
