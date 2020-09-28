@@ -15,7 +15,7 @@
 * [Facebook](https://www.facebook.com/newburyhackspace)
 
 
-## Repair Café West Berks
+### Repair Café West Berks
 
 * [Twitter](https://twitter.com/RepairCafeWB)
 * [Facebook](https://www.facebook.com/repaircafewb)
