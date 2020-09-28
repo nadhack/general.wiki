@@ -19,10 +19,10 @@ This section comprises some example rules/interpretations/extrapolations of the 
 #Rule 4, #Rule 5 and #Rule 6 can be summarised as "Be Nice to People". You should strive to do things which make the environment better for others, if you've done something (or failed to do something) in a community space which leaves others with a 'burden' (physical or mental) then you're not complying with the intent of the rules.
 
 ## Behaviour
-Do not attempt to force your interpretation of these Rules onto another Member (#Rule 1).
-[Rules Lawyering] is inappropriate and against the community spirit of the Hackspace (#Rule 1, #Rule 3).
-People cannot and should not be hacked emotionally, mentally or physically (#Rule 4). Anything that makes people feel worse about themselves or their environment around them must be avoided. The following items are examples of unacceptable behaviours:
-Manipulation
+1. Do not attempt to force your interpretation of these Rules onto another Member (#Rule 1).
+1. [Rules Lawyering] is inappropriate and against the community spirit of the Hackspace (#Rule 1, #Rule 3).
+1. People cannot and should not be hacked emotionally, mentally or physically (#Rule 4). Anything that makes people feel worse about themselves or their environment around them must be avoided. The following items are examples of unacceptable behaviours:
+1. 1. Manipulation
 Bullying
 Condemnation
 Ridicule
