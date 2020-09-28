@@ -22,17 +22,17 @@ This section comprises some example rules/interpretations/extrapolations of the 
 1. Do not attempt to force your interpretation of these Rules onto another Member (#Rule 1).
 1. [Rules Lawyering] is inappropriate and against the community spirit of the Hackspace (#Rule 1, #Rule 3).
 1. People cannot and should not be hacked emotionally, mentally or physically (#Rule 4). Anything that makes people feel worse about themselves or their environment around them must be avoided. The following items are examples of unacceptable behaviours:
-1.. Manipulation
-1.. Bullying
-1.. Condemnation
-1.. Ridicule
-1.. Teasing
-1. Negatively identifying an individual or group based on any characteristic, e.g. age, gender, background, personality, race, ethnicity, height.
-Remember that words written on paper or in email can and will be misinterpreted (#Rule 4). Phrase things carefully and ensure you remain positive.
-Try to avoid offering criticism of other people's work. Depending on the culture, background and personal situation of the recipient criticism can be received badly. Instead look to offer advice or alternative solutions without offering judgement on the solution already found.
-Find something positive to offer in everything you have to say (#Rule 4). If what you have to say is negative do not say it until you can find something positive to say.
-Seek to do things which reduce the burden on other members (#Rule 6, #Rule 7).
-Remember to give other users of the space peace and quiet when they are concentrating on things (#Rule 4).
+    1. Manipulation
+    1. Bullying
+    1. Condemnation
+    1. Ridicule
+    1. Teasing
+    1. Negatively identifying an individual or group based on any characteristic, e.g. age, gender, background, personality, race, ethnicity, height.
+1. Remember that words written on paper or in email can and will be misinterpreted (#Rule 4). Phrase things carefully and ensure you remain positive.
+1. Try to avoid offering criticism of other people's work. Depending on the culture, background and personal situation of the recipient criticism can be received badly. Instead look to offer advice or alternative solutions without offering judgement on the solution already found.
+1. Find something positive to offer in everything you have to say (#Rule 4). If what you have to say is negative do not say it until you can find something positive to say.
+1. Seek to do things which reduce the burden on other members (#Rule 6, #Rule 7).
+1. Remember to give other users of the space peace and quiet when they are concentrating on things (#Rule 4).
 If you will generate noise, mess or swarf ensure that you have checked with other users before doing so (#Rule 4).
 
 ## The workspaces
