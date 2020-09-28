@@ -11,3 +11,4 @@ See the Rules page for considerations regarding using both of these communicatio
 * [Membership Levels](https://github.com/nadhack/general/wiki/Membership-Levels)
 * Privacy Policy
 * Grievance Policy
+* Articles of Association 
